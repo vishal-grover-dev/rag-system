@@ -16,9 +16,9 @@ const Checkbox = React.forwardRef<
       "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary-400 focus-visible:ring-offset-2",
       "disabled:cursor-not-allowed disabled:opacity-50",
       // Neumorphic styling with brand colors
-      "bg-gradient-to-br from-white to-primary-50/50",
+      "bg-white",
       "shadow-[1px_1px_2px_rgba(37,99,235,0.1),-1px_-1px_2px_rgba(255,255,255,0.8)]",
-      "data-[state=checked]:bg-gradient-to-br data-[state=checked]:from-primary-500 data-[state=checked]:to-primary-600",
+      "data-[state=checked]:bg-primary-600",
       "data-[state=checked]:text-primary-foreground data-[state=checked]:border-primary-600",
       "data-[state=checked]:shadow-[inset_1px_1px_2px_rgba(0,0,0,0.2),inset_-1px_-1px_2px_rgba(255,255,255,0.1)]",
       className

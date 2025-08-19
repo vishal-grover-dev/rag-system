@@ -20,7 +20,7 @@ function Separator({
         // Neumorphic separator with brand colors
         "data-[orientation=horizontal]:h-px data-[orientation=horizontal]:w-full",
         "data-[orientation=vertical]:h-full data-[orientation=vertical]:w-px",
-        "bg-gradient-to-r from-transparent via-primary-200/60 to-transparent",
+        "bg-primary-200/60",
         "shadow-[0_1px_2px_rgba(37,99,235,0.1)]",
         className
       )}

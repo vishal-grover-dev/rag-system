@@ -31,21 +31,21 @@ const checkboxCardVariants = cva(
       variant: {
         default: {
           checked: [
-            "border-primary-400/80 bg-gradient-to-br from-primary-50/80 via-primary-100/40 to-primary-200/60",
+            "border-primary-400/80 bg-primary-100",
             "shadow-[inset_2px_2px_6px_rgba(0,0,0,0.1),inset_-2px_-2px_6px_rgba(255,255,255,0.8)]",
           ],
           unchecked: [
-            "border-neutral-200/60 bg-gradient-to-br from-neutral-50 to-neutral-100/60",
+            "border-neutral-200/60 bg-neutral-100",
             "hover:border-primary-300/50",
           ],
         },
         accent: {
           checked: [
-            "border-accent-400/80 bg-gradient-to-br from-accent-50/80 via-accent-100/40 to-accent-200/60",
+            "border-accent-400/80 bg-accent-100",
             "shadow-[inset_2px_2px_6px_rgba(0,0,0,0.1),inset_-2px_-2px_6px_rgba(255,255,255,0.8)]",
           ],
           unchecked: [
-            "border-neutral-200/60 bg-gradient-to-br from-neutral-50 to-neutral-100/60",
+            "border-neutral-200/60 bg-neutral-100",
             "hover:border-accent-300/50",
           ],
         },

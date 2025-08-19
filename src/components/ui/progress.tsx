@@ -7,18 +7,9 @@ import { cn } from "@/src/helpers/tailwind.helper";
 const progressVariants = cva(["relative w-full overflow-hidden rounded-full transition-all duration-300"], {
   variants: {
     variant: {
-      default: [
-        "bg-gradient-to-r from-neutral-100 to-neutral-200",
-        "shadow-[inset_2px_2px_6px_rgba(0,0,0,0.15),inset_-2px_-2px_6px_rgba(255,255,255,0.9)]",
-      ],
-      subtle: [
-        "bg-gradient-to-r from-neutral-50 to-neutral-100",
-        "shadow-[inset_1px_1px_3px_rgba(0,0,0,0.1),inset_-1px_-1px_3px_rgba(255,255,255,0.8)]",
-      ],
-      deep: [
-        "bg-gradient-to-r from-neutral-200 to-neutral-300",
-        "shadow-[inset_3px_3px_8px_rgba(0,0,0,0.2),inset_-3px_-3px_8px_rgba(255,255,255,0.95)]",
-      ],
+      default: ["bg-neutral-200", "shadow-[inset_2px_2px_6px_rgba(0,0,0,0.15),inset_-2px_-2px_6px_rgba(255,255,255,0.9)]"],
+      subtle: ["bg-neutral-100", "shadow-[inset_1px_1px_3px_rgba(0,0,0,0.1),inset_-1px_-1px_3px_rgba(255,255,255,0.8)]"],
+      deep: ["bg-neutral-300", "shadow-[inset_3px_3px_8px_rgba(0,0,0,0.2),inset_-3px_-3px_8px_rgba(255,255,255,0.95)]"],
     },
     size: {
       sm: "h-2",
@@ -35,17 +26,11 @@ const progressVariants = cva(["relative w-full overflow-hidden rounded-full tran
 const progressFillVariants = cva(["h-full rounded-full transition-all duration-500"], {
   variants: {
     fillVariant: {
-      primary: [
-        "bg-gradient-to-r from-primary-500 via-primary-600 to-accent-500",
-        "shadow-[2px_2px_6px_rgba(0,0,0,0.2)]",
-      ],
-      accent: ["bg-gradient-to-r from-accent-500 via-accent-600 to-accent-700", "shadow-[2px_2px_6px_rgba(0,0,0,0.2)]"],
-      success: ["bg-gradient-to-r from-green-500 via-green-600 to-emerald-500", "shadow-[2px_2px_6px_rgba(0,0,0,0.2)]"],
-      warning: [
-        "bg-gradient-to-r from-yellow-500 via-orange-500 to-orange-600",
-        "shadow-[2px_2px_6px_rgba(0,0,0,0.2)]",
-      ],
-      danger: ["bg-gradient-to-r from-red-500 via-red-600 to-red-700", "shadow-[2px_2px_6px_rgba(0,0,0,0.2)]"],
+      primary: ["bg-primary-600", "shadow-[2px_2px_6px_rgba(0,0,0,0.2)]"],
+      accent: ["bg-accent-600", "shadow-[2px_2px_6px_rgba(0,0,0,0.2)]"],
+      success: ["bg-green-600", "shadow-[2px_2px_6px_rgba(0,0,0,0.2)]"],
+      warning: ["bg-orange-600", "shadow-[2px_2px_6px_rgba(0,0,0,0.2)]"],
+      danger: ["bg-red-600", "shadow-[2px_2px_6px_rgba(0,0,0,0.2)]"],
     },
   },
   defaultVariants: {

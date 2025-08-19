@@ -15,16 +15,16 @@ const stepCardVariants = cva(
       state: {
         active: [
           "shadow-[inset_4px_4px_12px_rgba(0,0,0,0.15),inset_-4px_-4px_12px_rgba(255,255,255,0.9)]",
-          "border-2 border-primary-400/80 bg-gradient-to-br from-primary-50/80 via-primary-100/40 to-primary-200/60",
+          "border-2 border-primary-400/80 bg-primary-100",
         ],
         completed: [
           "shadow-[6px_6px_16px_rgba(0,0,0,0.1),-6px_-6px_16px_rgba(255,255,255,0.9)]",
-          "border border-accent-300/50 bg-gradient-to-br from-accent-50/60 to-accent-100/40",
+          "border border-accent-300/50 bg-accent-100",
           "hover:shadow-[8px_8px_20px_rgba(0,0,0,0.15),-8px_-8px_20px_rgba(255,255,255,0.95)]",
         ],
         inactive: [
           "shadow-[4px_4px_12px_rgba(0,0,0,0.08),-4px_-4px_12px_rgba(255,255,255,0.8)]",
-          "border border-neutral-200/60 bg-gradient-to-br from-neutral-50 to-neutral-100/60 opacity-70",
+          "border border-neutral-200/60 bg-neutral-100 opacity-70",
           "hover:opacity-90 hover:shadow-[6px_6px_16px_rgba(0,0,0,0.1),-6px_-6px_16px_rgba(255,255,255,0.9)]",
         ],
       },
@@ -38,8 +38,8 @@ const stepCardVariants = cva(
 const stepOverlayVariants = cva("absolute inset-0 opacity-0 transition-opacity duration-500 rounded-xl", {
   variants: {
     state: {
-      active: "opacity-100 bg-gradient-to-br from-primary-100/20 via-transparent to-primary-200/30",
-      completed: "opacity-60 bg-gradient-to-br from-accent-100/15 via-transparent to-accent-200/25",
+      active: "opacity-100 bg-primary-100/30",
+      completed: "opacity-60 bg-accent-100/30",
       inactive: "",
     },
   },
@@ -55,15 +55,15 @@ const stepIconVariants = cva(
       state: {
         active: [
           "shadow-[inset_3px_3px_8px_rgba(0,0,0,0.2),inset_-3px_-3px_8px_rgba(255,255,255,0.1)]",
-          "bg-gradient-to-br from-primary-600 to-primary-700 text-white",
+          "bg-primary-700 text-white",
         ],
         completed: [
           "shadow-[3px_3px_8px_rgba(0,0,0,0.1),-3px_-3px_8px_rgba(255,255,255,0.9)]",
-          "bg-gradient-to-br from-accent-500 to-accent-600 text-white",
+          "bg-accent-600 text-white",
         ],
         inactive: [
           "shadow-[2px_2px_6px_rgba(0,0,0,0.08),-2px_-2px_6px_rgba(255,255,255,0.8)]",
-          "bg-gradient-to-br from-neutral-100 to-neutral-200 text-neutral-500",
+          "bg-neutral-200 text-neutral-500",
         ],
       },
     },
@@ -82,9 +82,9 @@ const stepNumberVariants = cva(
   {
     variants: {
       state: {
-        active: "bg-gradient-to-br from-primary-600 to-primary-700 text-white",
-        completed: "bg-gradient-to-br from-accent-500 to-accent-600 text-white",
-        inactive: "bg-gradient-to-br from-neutral-300 to-neutral-400 text-neutral-700",
+        active: "bg-primary-700 text-white",
+        completed: "bg-accent-600 text-white",
+        inactive: "bg-neutral-400 text-neutral-700",
       },
     },
     defaultVariants: {
@@ -98,8 +98,8 @@ const stepIndicatorVariants = cva(
   {
     variants: {
       state: {
-        active: "w-3/4 bg-gradient-to-r from-primary-400/80 via-primary-600 to-primary-400/80 shadow-sm",
-        completed: "w-2/3 bg-gradient-to-r from-accent-400/80 via-accent-500 to-accent-400/80",
+        active: "w-3/4 bg-primary-600 shadow-sm",
+        completed: "w-2/3 bg-accent-500",
         inactive: "w-0",
       },
     },

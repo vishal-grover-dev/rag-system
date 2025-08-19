@@ -33,7 +33,7 @@ const inputVariants = cva(
           "focus:shadow-[inset_2px_2px_6px_rgba(0,0,0,0.12),inset_-2px_-2px_6px_rgba(255,255,255,0.95)]",
         ],
         inset: [
-          "bg-gradient-to-br from-neutral-50/80 to-neutral-100/60 border-neutral-200/60",
+          "bg-neutral-100 border-neutral-200/60",
           "shadow-[inset_1px_1px_3px_rgba(0,0,0,0.08),inset_-1px_-1px_3px_rgba(255,255,255,0.8)]",
           "focus:border-primary-300/70 focus:ring-1 focus:ring-primary-500/15",
           "focus:shadow-[inset_2px_2px_6px_rgba(0,0,0,0.1),inset_-2px_-2px_6px_rgba(255,255,255,0.9)]",

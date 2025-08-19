@@ -1,0 +1,9 @@
+node_modules/
+.next/
+dist/
+build/
+coverage/
+.tmp/
+.DS_Store
+package-lock.json
+
